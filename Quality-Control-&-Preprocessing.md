@@ -19,5 +19,7 @@ It is apparent that additional processing can lead to lower-quality data. In our
 
 For the next steps of the analysis the provided clean data were utilized.
 
+_All the mentioned files can be found at [results/QC_preprocessing](https://github.com/AgapiSim/Genome_Analysis/tree/main/results/QC_preprocessing).
+
  
 
