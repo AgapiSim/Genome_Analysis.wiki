@@ -17,7 +17,7 @@ No unpaired reads were found. The results of quality control after the additiona
 
 It is apparent that additional processing can lead to lower-quality data. In our case, we see that the overall quality is good but the length of the reads has a greater range (35-90 bases) than the ideally equal one (that we had in the provided data - 90 bases).
 
-__For the next steps of the analysis the provided clean data were utilized.____
+__For the next steps of the analysis the provided clean data were utilized.___
 
 _All the mentioned files can be found at [results/QC_preprocessing](https://github.com/AgapiSim/Genome_Analysis/tree/main/results/QC_preprocessing)._
 
