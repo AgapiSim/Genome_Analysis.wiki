@@ -13,7 +13,7 @@ The code above:
 * Sets a minimum quality required to keep a base at 20 (LEADING:20)
 * Specifies the minimum quality required to keep a base (TRAILING:20)
 
-The results of quality control after the additional trimming can be found in the files _E745-1.L500_1_trimmed_clean_fastqc.html_ and _E745-1.L500_1_trimmed_clean_fastqc.html_.
+No unpaired reads were found. The results of quality control after the additional trimming can be found in the files _E745-1.L500_1_trimmed_clean_fastqc.html_ and _E745-1.L500_1_trimmed_clean_fastqc.html_.
 
 It is apparent that additional processing can lead to lower-quality data. In our case, we see that the overall quality is good but the length of the reads has a greater range (35-90 bases) than the ideally equal one (that we had in the provided data - 90 bases).
 
