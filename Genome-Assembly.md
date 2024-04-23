@@ -1,4 +1,4 @@
-Long read assembly | PacBio with Flye
+Long read assembly | PacBio with Flye and correction with Pilon and Illumina reads
 
 Short reads assembly | Illumina with SPAdes
 
