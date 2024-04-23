@@ -17,14 +17,14 @@ _WGS: Whole Genome Analysis, RNA_seq: RNA sequencing, Tn_seq: Transposone sequen
 | 28/03/2024 | Github_setup                     | active   | --                                             |                   | --                      | 3h                    |
 | 10/04/2024 | DNAseq_readsQC                  | complete | DNA_Illumina_short_reads                       | FastQC            | 10min                   | 1h                    |
 | 10/04/2024 | Short_reads_preprocessing        | complete | RNA_Illumina_short_reads                       | Trimmomatic       | 50min                   | 2h                    |
-| 12/04/2024 | Genome_Assembly_short_long       | complete   | DNA_PacBio_long_reads, DNA_Oxford_long_reads, DNA_Illumina_short_reads | Flye, Spades      | 6h                      | 12h                   |
+| 12/04/2024 | Genome_Assembly_short_long       | complete   | DNA_PacBio_long_reads, DNA_Oxford_long_reads, DNA_Illumina_short_reads | Flye & Correction with Pilon, Spades      | 30min                      | 12h                   |
 | 14/04/2024 | Assembly_Evaluation              | complete | Assembled_genomes                               | Quast, Busco             | 1.5h                    | 3h                    |
 | 14/04/2024 | Annotation                       | complete | Assembled_genome                               | Prokka            | 5min                    | 5h                    |
 | 18/04/2024 | Synteny_comparison/DNA_mapping   | active | NCBI_reference_genome, DNA_reads               | Blastn & Artemis, Mummer            |                         |                       |
 | 23/04/2024 | RNA_mapping                      | complete | Assembled_genome, RNA_Illumina_short_reads    | BWA, SAMtools               | 30min                   | 3h                    |
 | 23/04/2024 | DNA_Tnseq_reads_mapping          | inactive | TnSeq_single_short_reads                       | BWA               | 15min                   | 2h                    |
-| 29/04/2023 | Reads_count_single_paired_ends   | complete | aligned_Illumina_short_reads                   | Htseq             | 7h                      | 10h                   |
-| 03/05/2024 | Differential_Expression         | active | aligned_Illumina_short_reads                   | DESeq2_R          | 30min                   | 4h                    |
+| 29/04/2023 | Reads_count_single_paired_ends   | complete | aligned_Illumina_short_reads                   | Htseq             | 4h                      | 10h                   |
+| 03/05/2024 | Differential_Expression         | active | aligned_Illumina_short_reads                   | DESeq2_R          | 10min                   | 4h                    |
 
 ## Workflow of Analysis
 
