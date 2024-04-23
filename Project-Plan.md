@@ -6,7 +6,7 @@
 | WGS     | Enterococcus_faecalis | human_rectal_swamp | --                  | PacBio_RSII_SMRT   | --                 |
 | WGS     | Enterococcus_faecalis | human_rectal_swamp | --                  | Oxford_MinION       | --                 |
 | RNA_seq | Enterococcus_faecalis | BHI_medium_cultutr, Human_inactivated_serum_culture, | Exponential_growth | Illumina_HiSeq_2500_Plattform | 100bp_paired_end |
-| Tn_seq  | Enterococcus_faecalis | BHI_medium_cultutr, Human_inactivated_serum_culture, | Exponential_growth | Illumina_HiSeq_2500_Plattform | 50nt_single_end   |
+| Tn_seq  | Enterococcus_faecalis | BHI_medium_culture, Heat_inactivated_human_serum_culture, | Exponential_growth | Illumina_HiSeq_2500_Plattform | 50nt_single_end   |
 
 _WGS: Whole Genome Analysis, RNA_seq: RNA sequencing, Tn_seq: Transposone sequencing_
 ## Timeline of Analysis
