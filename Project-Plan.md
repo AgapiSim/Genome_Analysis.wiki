@@ -16,7 +16,7 @@ _WGS: Whole Genome Analysis, RNA_seq: RNA sequencing, Tn_seq: Transposone sequen
 | 27/03/2024 | Project_plan                     | active   | --                                             | draw.io           | --                      | 4h                    |
 | 28/03/2024 | Github_setup                     | active   | --                                             |                   | --                      | 3h                    |
 | 10/04/2024 | DNAseq_readsQC                  | complete | DNA_Illumina_short_reads                       | FastQC            | 10min                   | 1h                    |
-| 10/04/2024 | Short_reads_preprocessing        | complete | RNA_Illumina_short_reads                       | Trimmomatic       | 50min                   | 2h                    |
+| 10/04/2024 | Short_reads_preprocessing        | complete | DNA_Illumina_short_reads                       | Trimmomatic       | 50min                   | 2h                    |
 | 12/04/2024 | Genome_Assembly_short_long       | complete   | DNA_PacBio_long_reads, DNA_Oxford_long_reads, DNA_Illumina_short_reads | Flye & Correction with Pilon, Spades      | 30min                      | 12h                   |
 | 14/04/2024 | Assembly_Evaluation              | complete | Assembled_genomes                               | Quast, Busco             | 1.5h                    | 3h                    |
 | 14/04/2024 | Annotation                       | complete | Assembled_genome                               | Prokka            | 5min                    | 5h                    |
