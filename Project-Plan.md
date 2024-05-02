@@ -29,5 +29,8 @@ _WGS: Whole Genome Analysis, RNA_seq: RNA sequencing, Tn_seq: Transposone sequen
 ## Workflow of Analysis
 
 ![workflow_ga](https://github.com/AgapiSim/Genome_Analysis/assets/147267640/390689ea-e122-4d9f-960f-f4b626bc46d7)
+![workflow_ga drawio](https://github.com/AgapiSim/Genome_Analysis/assets/147267640/0035a82a-b0f1-4710-bb20-255d7c08b158)
+
+
 
 _* Same color steps can be performed parallely_
