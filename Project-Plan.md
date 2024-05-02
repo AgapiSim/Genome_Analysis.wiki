@@ -21,10 +21,10 @@ _WGS: Whole Genome Analysis, RNA_seq: RNA sequencing, Tn_seq: Transposone sequen
 | 14/04/2024 | Assembly_Evaluation              | complete | Assembled_genomes                               | Quast, Busco             | 1.5h                    | 3h                    |
 | 14/04/2024 | Annotation                       | complete | Assembled_genome                               | Prokka            | 5min                    | 5h                    |
 | 18/04/2024 | Synteny_comparison/DNA_mapping   | active | NCBI_reference_genome, DNA_reads               | Blastn & Artemis, Mummer            |                         |                       |
-| 23/04/2024 | RNA_mapping                      | complete | Assembled_genome, RNA_Illumina_short_reads    | BWA, SAMtools               | 30min                   | 3h                    |
-| 23/04/2024 | DNA_Tnseq_reads_mapping          | inactive | TnSeq_single_short_reads                       | BWA               | 15min                   | 2h                    |
-| 29/04/2023 | Reads_count_single_paired_ends   | complete | aligned_Illumina_short_reads                   | Htseq             | 4h                      | 10h                   |
-| 03/05/2024 | Differential_Expression         | active | aligned_Illumina_short_reads                   | DESeq2_R          | 10min                   | 4h                    |
+| 18/04/2024 | RNA_mapping                      | complete | Assembled_genome, RNA_Illumina_short_reads    | BWA, SAMtools               | 30min                   | 3h                    |
+| 18/04/2023 | Reads_count_single_paired_ends   | complete | aligned_Illumina_short_reads                   | Htseq             | 4h                      | 10h                   |
+| 20/04/2024 | Differential_Expression         | complete | aligned_Illumina_short_reads                   | DESeq2_R          | 10min                   | 4h                    |
+| 25/04/2024 | Plasmid Identification          | complete | constructed assembly                       | PlasmidFinder (webtool DTU)               | 15min                   | 10min                    |
 
 ## Workflow of Analysis
 
