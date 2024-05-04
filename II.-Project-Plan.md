@@ -22,9 +22,9 @@ _WGS: Whole Genome Analysis, RNA_seq: RNA sequencing, Tn_seq: Transposone sequen
 | 14/04/2024 | Annotation                       | complete | Assembled_genome                               | Prokka            | 5min                    | 5h                    |
 | 18/04/2024 | Synteny_comparison/DNA_mapping   | complete | NCBI_reference_genome, DNA_reads               | Blastn & Artemis, Mummer            |                         |                       |
 | 18/04/2024 | RNA_mapping                      | complete | Assembled_genome, RNA_Illumina_short_reads    | BWA, SAMtools               | 30min                   | 3h                    |
-| 18/04/2023 | Reads_count_single_paired_ends   | complete | aligned_Illumina_short_reads                   | Htseq             | 4h                      | 10h                   |
-| 20/04/2024 | Differential_Expression         | complete | aligned_Illumina_short_reads                   | DESeq2_R          | 10min                   | 4h                    |
-| 25/04/2024 | Plasmid Identification          | complete | constructed assembly                       | PlasmidFinder (webtool DTU)               | 15min                   | 10min                    |
+| 18/04/2023 | Reads_count_single_paired_ends   | complete | aligned_RNA_Illumina_short_reads                   | Htseq             | 4h                      | 10h                   |
+| 20/04/2024 | Differential_Expression         | complete | aligned_RNA_Illumina_short_reads                   | DESeq2_R          | 10min                   | 4h                    |
+| 25/04/2024 | Plasmid Identification          | complete | Assembled_genome                       | PlasmidFinder (webtool DTU)               | 15min                   | 10min                    |
 
 ## Workflow of Analysis
 
