@@ -11,21 +11,20 @@
 _WGS: Whole Genome Analysis, RNA_seq: RNA sequencing, Tn_seq: Transposone sequencing_
 ## Timeline of Analysis
 
-| Date       | Process                          | Status   | Data                                           | Software          | Estimated Analysis Time | Predicted Needed Time |
-|------------|----------------------------------|----------|------------------------------------------------|-------------------|-------------------------|-----------------------|
-| 27/03/2024 | Project_plan                     | active   | --                                             | draw.io           | --                      | 4h                    |
-| 28/03/2024 | Github_setup                     | active   | --                                             |                   | --                      | 3h                    |
-| 10/04/2024 | DNAseq_readsQC                  | complete | DNA_Illumina_short_reads                       | FastQC            | 10min                   | 1h                    |
-| 10/04/2024 | Short_reads_preprocessing        | complete | DNA_Illumina_short_reads                       | Trimmomatic       | 50min                   | 2h                    |
-| 12/04/2024 | Genome_Assembly_short_long       | complete   | DNA_PacBio_long_reads, DNA_Oxford_long_reads, DNA_Illumina_short_reads | Flye & Correction with Pilon, Spades      | 30min                      | 12h                   |
-| 14/04/2024 | Assembly_Evaluation              | complete | Assembled_genomes                               | Quast, Busco             | 1.5h                    | 3h                    |
-| 14/04/2024 | Annotation                       | complete | Assembled_genome                               | Prokka            | 5min                    | 5h                    |
-| 18/04/2024 | Synteny_comparison/DNA_mapping   | complete | NCBI_reference_genome, DNA_reads               | Blastn & Artemis, Mummer            |                         |                       |
-| 18/04/2024 | RNA_mapping                      | complete | Assembled_genome, RNA_Illumina_short_reads    | BWA, SAMtools               | 30min                   | 3h                    |
-| 18/04/2023 | Reads_count_single_paired_ends   | complete | aligned_RNA_Illumina_short_reads                   | Htseq             | 4h                      | 10h                   |
-| 20/04/2024 | Differential_Expression         | complete | aligned_RNA_Illumina_short_reads                   | DESeq2_R          | 10min                   | 4h                    |
-| 25/04/2024 | Plasmid Identification          | complete | Assembled_genome                       | PlasmidFinder (webtool DTU)               | 15min                   | 10min                    |
-
+| Date       | Process                          | Status   | Data                                           | Software          |  Analysis Time | 
+|------------|----------------------------------|----------|------------------------------------------------|-------------------|-------------------------|
+| 27/03/2024 | Project_plan                     | active   | --                                             | draw.io           | --                      |
+| 28/03/2024 | Github_setup                     | active   | --                                             |                   | --                      |
+| 10/04/2024 | DNAseq_readsQC                  | complete | DNA_Illumina_short_reads                       | FastQC            | 10min                   |
+| 10/04/2024 | Short_reads_preprocessing        | complete | DNA_Illumina_short_reads                       | Trimmomatic       | 50min                   |
+| 12/04/2024 | Genome_Assembly_short_long       | complete   | DNA_PacBio_long_reads, DNA_Oxford_long_reads, DNA_Illumina_short_reads | Flye & Correction with Pilon, Spades      | 30min                      |
+| 14/04/2024 | Assembly_Evaluation              | complete | Assembled_genomes                               | Quast, Busco             | 1.5h                    |
+| 14/04/2024 | Annotation                       | complete | Assembled_genome                               | Prokka            | 5min                    |
+| 18/04/2024 | Synteny_comparison/DNA_mapping   | complete | NCBI_reference_genome, DNA_reads               | Blastn & Artemis, Mummer            |                         |
+| 18/04/2024 | RNA_mapping                      | complete | Assembled_genome, RNA_Illumina_short_reads    | BWA, SAMtools               | 30min                   |
+| 18/04/2023 | Reads_count_single_paired_ends   | complete | aligned_RNA_Illumina_short_reads                   | Htseq             | 4h                      |
+| 20/04/2024 | Differential_Expression         | complete | aligned_RNA_Illumina_short_reads                   | DESeq2_R          | 10min                   |
+| 25/04/2024 | Plasmid Identification          | complete | Assembled_genome                       | PlasmidFinder (webtool DTU)               | 15min                   |
 ## Workflow of Analysis
 
 ![workflow_ga drawio](https://github.com/AgapiSim/Genome_Analysis/assets/147267640/0035a82a-b0f1-4710-bb20-255d7c08b158)
