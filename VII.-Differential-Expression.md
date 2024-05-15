@@ -1,4 +1,8 @@
- Differential Expression
+Differential Expression analysis is a powerfull procedure used to discern between genes that appear difference in their expression levels under different conditions. In this project we are interested in identifying differentially expressed genes in the bacterium _Enterococcus faecium_ cultivated under two different condition, in Brain Heart infusion (BH) media that contains all the necessary nutrient for the growth of the bacterium and in human serum that simulates a poor in nutrients environment. By analysing transcriptomic data obtained by bacteria growing in those different conditions (in the same growth phase - exponential) we can infer what are those genes responsible for the growth and survival in the different environment.
+
+# Differential expression with DESeq2
+
+[DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html) is a powerful tool that 
 
 ## Heatmap of top differentially expressed genes
 
