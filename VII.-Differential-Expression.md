@@ -21,6 +21,8 @@ MA plots represent the log2-fold change (M) versus the average of normalized cou
 
 ## Heatmap of top differentially expressed genes
 
+After Differential Expression, the top 20 upregulated and 20 downregulated genes were extracted to investigate their role and possible contribution to the growth of the bacteria in the different conditions.
+ 
 Below the normalized count reads of the 20 top upregulated and 20 top downregulated genes are plotted in a heatmap. The first three columns refer to the condition of the bacteria cultivated in human serum while the last three ones on the refer to the control condition Brain Heart infusion (BH). The red color signifies high expression levels, the yellow color medium express
 
 ![de_heatmap](https://github.com/AgapiSim/Genome_Analysis/assets/147267640/5285a357-ffcd-47f6-8344-867a438d9d68)
@@ -76,3 +78,5 @@ In the tables below more information on the exact most significantly differentia
 | EPBGNNHA_01464  | CDS   | purS | Phosphoribosylformylglycinamidine synthase subunit PurS |
 | EPBGNNHA_01465  | CDS   | purC | Phosphoribosylaminoimidazole-succinocarboxamide synthase |
 | EPBGNNHA_01815  | CDS   |      | hypothetical protein                      |
+
+# Conclusions and Comparison with the Paper
