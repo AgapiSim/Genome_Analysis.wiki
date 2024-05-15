@@ -1,12 +1,24 @@
-Differential Expression analysis is a powerfull procedure used to discern between genes that appear difference in their expression levels under different conditions. In this project we are interested in identifying differentially expressed genes in the bacterium _Enterococcus faecium_ cultivated under two different condition, in Brain Heart infusion (BH) media that contains all the necessary nutrient for the growth of the bacterium and in human serum that simulates a poor in nutrients environment. By analysing transcriptomic data obtained by bacteria growing in those different conditions (in the same growth phase - exponential) we can infer what are those genes responsible for the growth and survival in the different environment.
+Differential Expression analysis is a powerful procedure used to discern between genes that appear difference in their expression levels under different conditions. In this project, we are interested in identifying differentially expressed genes in the bacterium _Enterococcus faecium_ cultivated under two different conditions, in Brain Heart infusion (BH) media that contains all the necessary nutrients for the growth of the bacterium and in human serum that simulates a poor in nutrients environment. By analyzing transcriptomic data obtained by bacteria growing in those different conditions (in the same growth phase - exponential) we can infer what are the genes responsible for the growth and survival in the different environments.
 
 # Differential expression with DESeq2
 
-[DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html) is a powerful tool that 
+[DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html) is a powerful tool designed for differential expression of RNA-seq data. It allows for various tasks such as:
+
+* normalization as typically transcriptomic data have variations due to differences in sequencing depths and other factors
+* statistical modeling by fitting count reads in a negative binomial distribution which has been found to work nicely with data with increased dispersion
+* differential expression by calculating the log-fold change and statistical significance for each gene 
+* shrinkage of log-fold change for improved accuracy and visualization
+
+In this project the DESeq2 was utilized to identify the most significant genes affect the bacteria growth in BH and serum.
+
+![de_MAplot_shrunk](https://github.com/AgapiSim/Genome_Analysis/assets/147267640/6eb55ff3-16b7-4c43-ba71-44f45cd2fbdf)
+
+
 
 ## Heatmap of top differentially expressed genes
 
 Below the normalized count reads of the 20 top upregulated and 20 top downregulated genes are plotted in a heatmap. The first three columns refer to the condition of the bacteria cultivated in human serum while the last three ones on the refer to the control condition Brain Heart infusion (BH). The red color signifies high expression levels, the yellow color medium express
+
 ![de_heatmap](https://github.com/AgapiSim/Genome_Analysis/assets/147267640/5285a357-ffcd-47f6-8344-867a438d9d68)
 
 In the tables below more information on the exact most significantly differentially expressed genes and their function can be found as extracted by Prokka (see [IV.Annotation](https://github.com/AgapiSim/Genome_Analysis/wiki/IV.-Annotation).
