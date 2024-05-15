@@ -9,7 +9,11 @@ Differential Expression analysis is a powerful procedure used to discern between
 * differential expression by calculating the log-fold change and statistical significance for each gene 
 * shrinkage of log-fold change for improved accuracy and visualization
 
-In this project the DESeq2 was utilized to identify the most significant genes affect the bacteria growth in BH and serum.
+In this project the DESeq2 was utilized to identify the most significant genes affect the bacteria growth in BH and serum. The main results are presented below:
+
+## MA plot
+
+MA plots represent the log2-fold change (M) versus the average of normalized counts (A) across conditions. More specifically, in the y-axis the difference in expression of the genes in difference conditions is presented. Positive values indicate upregulation while negative values indicate downregulation. THe x-axis represents the average expression od the genes across conditions which provides information on the adudances of the genes. The horizontal line on 0 represents genes with no differential expression. The ablines here represent a threshold of genes with statistical significance<0.001 and and -1<log2-fold change<1 which is a typical-heuristic threshold in filtering non significantly differential expressed genes. 
 
 ![de_MAplot_shrunk](https://github.com/AgapiSim/Genome_Analysis/assets/147267640/6eb55ff3-16b7-4c43-ba71-44f45cd2fbdf)
 
