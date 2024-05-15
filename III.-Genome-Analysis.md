@@ -41,7 +41,7 @@ Since the _Enterococcus faecium_ has already been assembled and a reference geno
 
 After running Flye, an assembly.fasta file should be produced containing the final assembly with all the contigs found from the analysis. Furthermore, additional files containing information on the final repeat graphs, the contigs, and the in-between steps will also be available.
 
-### Improving Flye with Pilon (Additional step)
+### Improving Flye assembly with Pilon (Additional step)
 
 Since Illumina reads were also available, to further improve the assembly the software tool [Pilon](https://github.com/broadinstitute/pilon?tab=readme-ov-file) was selected. Pilon uses Illumina short reads to correct base errors, small indels, and misassemblies in the provided assembly (the Flye assembly in our case). The code used can be seen below:
 
