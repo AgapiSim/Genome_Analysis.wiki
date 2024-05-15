@@ -134,4 +134,4 @@ By utilizing the Pathway Commons, the below paths were associated with them:
 
 Indeed as found in the paper, genes related to purine metabolism are appear to be upregulated. Additionally genes related to deficiencies are upregulated which indicates the attempts of the bacteria to survive in an environment with scarce nutrients. 
 
-_As control the BH condition is set_
+_As control the BH condition is selected_
