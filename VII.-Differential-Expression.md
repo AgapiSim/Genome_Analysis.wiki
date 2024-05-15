@@ -105,7 +105,7 @@ Here we can see that genes related to the metabolism of energy-consuming process
 
 Upregulation of genes usually signifies an increase in their products and hence significance of their function under different conditions. The common upregulated genes from the present analysis in comparison with the paper are:
 
-_"dppE"   "oppB"   "dppC"   "gspA_1" "gspA_2" "yghA"   "purD"   "purH"   "purN"   "purM"   "purL" _
+_"dppE"   "oppB"   "dppC"   "gspA_1" "gspA_2" "yghA"   "purD"   "purH"   "purN"   "purM"   "purL"_
 
 
 By utilizing the Pathway Commons, the below paths were associated with them:
