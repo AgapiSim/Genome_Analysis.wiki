@@ -1,10 +1,13 @@
-Differential Expression
+ Differential Expression
 
-Heatmap of top differential expressed genes
+## Heatmap of top differentially expressed genes
 
+Below the normalized count reads of the 20 top upregulated and 20 top downregulated genes are plotted in a heatmap. The first three columns refer to the condition of the bacteria cultivated in human serum while the last three ones on the refer to the control condition Brain Heart infusion (BH). The red color signifies high expression levels, the yellow color medium express
 ![de_heatmap](https://github.com/AgapiSim/Genome_Analysis/assets/147267640/5285a357-ffcd-47f6-8344-867a438d9d68)
 
-# Downregulated Genes
+In the tables below more information on the exact most significantly differentially expressed genes and their function can be found as extracted by Prokka (see [IV.Annotation](https://github.com/AgapiSim/Genome_Analysis/wiki/IV.-Annotation).
+
+### Downregulated Genes
 
 | locus_tag       | ftype | gene   | product                                                       |
 |-----------------|-------|--------|---------------------------------------------------------------|
@@ -29,7 +32,7 @@ Heatmap of top differential expressed genes
 | EPBGNNHA_02700  | CDS   | lacS   | Lactose permease                                              |
 | EPBGNNHA_02869  | CDS   |        | hypothetical protein                                          |
 
-# Upregulated Genes
+### Upregulated Genes
 
 | locus_tag       | ftype | gene | product                                   |
 |-----------------|-------|------|-------------------------------------------|
