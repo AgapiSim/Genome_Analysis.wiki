@@ -1,6 +1,7 @@
-Synteny Comparison
+As an additional step in the present analysis, a synteny comparison was performed. Typically, synteny comparison can be used to understand evolutionary relationships, genomic rearrangements, and structural variations between the two genomes by aligning them. 
 
-
-## Mummer plot
+In the present project, the produced assembly was compared with the reference genome of the studied species in order to evaluate the quality of the assembly and try to identify structural variations between the species. For this purpose, the tools [nucmer and mummerplot](https://mummer4.github.io/tutorial/tutorial.html) were utilized. Numcer is a whole genome aligner that produces an output for the mummerplot visualization tool. Below the synteny comparison can be viewed: 
 
 ![mummer_spades_scaf](https://github.com/AgapiSim/Genome_Analysis/assets/147267640/3f7cbeda-1cf4-4db9-bae5-a6582b5d863d)
+
+On the x-axis, the two sequences (genome and plasmid) of the reference are depicted while on the y-axis the scaffolds produced by SPades. It is apparent that the two genomes align well and continuously. Forward alignments are represented with red color while reversing with blue. An inversion of a long sequence segment is present. That is considered normal between different strains of the same bacterial species. On the top right, a separate forward alignment indicates the circularity of the genome. Finally, the lack of alignment between the plasmid sequence of the reference and the last smaller scaffolds of the SPades assembly could indicate the inclusion of different plasmids between the different samples. As seen in the [Plasmid Identification analysis](https://github.com/AgapiSim/Genome_Analysis/wiki/VIII.-Additional-Analysis) indeed the first two scaffolds of the assembly seem to correspond in the nuclear sequence while the rest are identified as plasmids.
