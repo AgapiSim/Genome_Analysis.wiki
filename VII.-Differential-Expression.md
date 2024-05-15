@@ -80,3 +80,58 @@ In the tables below more information on the exact most significantly differentia
 | EPBGNNHA_01815  | CDS   |      | hypothetical protein                      |
 
 # Conclusions and Comparison with the Paper
+
+## Downregulated genes
+
+Genes that are found to be downregulated in different conditions usually indicate an inactivation or decrease of specific functions. By comparing the top downregulated found in this analysis with those of the [paper](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4299-9#Sec20) the below were found to be in common:
+
+_"yvdD"   "lacC_1"   "ahpF"   "ahpC"   "accA"   "accD"   "fabZ_2" "accB"   "fabF"   "fabD"   "fabH"_ 
+
+By running those gene in the [Pathway Commons](https://apps.pathwaycommons.org/), 9 pathways were found to be associated with the mentioned gens:
+
+* Fatty acid biosynthesis
+* Tolerance of reactive oxygen produced by macrophages
+* Cell redox homeostasis
+* Tolerance by Mtb to nitric oxide produced by macrophages
+* Propanoate metabolism
+* Pyruvate metabolism
+* Biosynthesis of unsaturated fatty acids
+* TP53 Regulates Metabolic Genes
+
+Here we can see that genes related to the metabolism of energy-consuming processes or pathways involved in the synthesis of macromolecules, such as fatty acids and amino acids are downregulated which might indicate an attempt to conserve energy in nutrient-poor environments as a survival strategy.
+
+
+## Upregulated genes
+
+Upregulation of genes usually signifies an increase in their products and hence significance of their function under different conditions. The common upregulated genes from the present analysis in comparison with the paper are:
+
+_"dppE"   "oppB"   "dppC"   "gspA_1" "gspA_2" "yghA"   "purD"   "purH"   "purN"   "purM"   "purL" _
+
+
+By utilizing the Pathway Commons, the below paths were associated with them:
+
+* inosine-5'-phosphate biosynthesis II
+* purine nucleotides de novo biosynthesis II
+* One carbon pool by folate
+* Xanthinuria Type I
+* Xanthine Dehydrogenase Deficiency (Xanthinuria)
+* Adenine Phosphoribosyltransferase Deficiency (APRT)
+* Myoadenylate Deaminase Deficiency
+* Xanthinuria Type II
+* Mitochondnate Lyase Deficiency
+* Adenosine Deaminase Deficiency
+* Thioguanine Action Pathway
+* Azathioprine Action Pathway
+* Mercaptopurine Action Pathway
+* Purine metabolism
+* Purine ribonucleoside monophosphate biosynthesisduria
+* Adenylosuccinate Lyase Deficiency
+* Adenosine Deaminase Deficiency
+* Purine Metabolism
+* Thioguanine Action Pathway
+* Azathioprine Action Pathway
+* Mercaptopurine Action Pathway
+
+Indeed as found in the paper, genes related to purine metabolism are appear to be upregulated. Additionally genes related to deficiencies are upregulated which indicates the attempts of the bacteria to survive in an environment with scarce nutrients. 
+
+_As control the BH condition is set_
