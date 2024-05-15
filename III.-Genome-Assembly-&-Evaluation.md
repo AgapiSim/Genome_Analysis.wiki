@@ -32,7 +32,7 @@ SPades outputs various files containing information on the contigs, the graphs a
 
 After obtaining an assembly it is critical to evaluate its quality. There are plenty of tools to do so but here [QUAST](https://github.com/ablab/quast) and [BUSCO](https://busco.ezlab.org/busco_userguide.html) were selected.
 
-## Obtaining Statistic Metrics with QUAST
+## Statistic Metrics with QUAST
 
 QUAST is a genome assembly evaluation toolkit that calculates various metrics to help assess the quality of an assembly. Some of the main interest are the number of large contigs and their length, N50 (length of a contig, so that when all contigs sorted by that specific contigs all together cover at least 50% of the assembly), the number of various types of misassemblies, the genome fraction (percentage of assembled genome compared to a reference) and many more. The detailed output of the QUAST for the Flye Pilon assembly can be found [here](https://github.com/AgapiSim/Genome_Analysis/blob/main/results/pac_assembly/pac_pilon_quast_eval/report.pdf) and for the SPade assembly [here](https://github.com/AgapiSim/Genome_Analysis/blob/main/results/spades_assembly/spades_quast_eval/report.pdf).
 
@@ -49,7 +49,8 @@ SPades assembly:
 Based on the results, it is apparent that both assemblies are quite similar, however, Flye Pilon assembly has an N50 = 1362712 (L50 = 2 contigs) while SPades N50 = 2057303 (L50 = 1 contigs) suggesting that SPades contains contigs with continuous information longer than Flye Pilon covering at least the 50% of the assembly's size. Additionally, although minor differences, SPades has 188 misassemblies corresponding to 2 contigs, while Flye Pilon 190 misassemblies corresponding to 3 contigs. Finally, the genome fraction seems to be pretty similar for both assemblies. 
 
 Based on the above results and the BUSCO analysis (see below), the SPades assembly was selected as for downstream analysis as it was found to be slightly better than the Flye Pilon one. 
-## Checking for Conserved Genes with BUSCO
+
+## Conserved Genes with BUSCO
 
 BUSCO assesses genome assembly completeness by using a database of conserved genes. It is advised for the specific lineaged of the studied species to be selected to ensure more accurate and robust results.
                                       
