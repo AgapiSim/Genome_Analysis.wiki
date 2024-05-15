@@ -6,7 +6,7 @@ Although the SPAdes assembly was selected for downstream analysis, the PacBio Pi
 
 The following command was used to annotate the PacBio Pilon assembly:
 
-`prokka \
+`prokka \n
         --outdir ../results/pac_assembly/prokka_annot --force \
         --prefix E_faecium --addgenes \
         --genus Enterococcus --species faecium --strain E745 \
