@@ -6,22 +6,22 @@ Although the SPAdes assembly was selected for downstream analysis, the PacBio Pi
 
 The following command was used to annotate the PacBio Pilon assembly:
 
-`prokka \n
-        --outdir ../results/pac_assembly/prokka_annot --force \
-        --prefix E_faecium --addgenes \
-        --genus Enterococcus --species faecium --strain E745 \
-        --kingdom Bacteria \
+`prokka 
+        --outdir ../results/pac_assembly/prokka_annot --force 
+        --prefix E_faecium --addgenes 
+        --genus Enterococcus --species faecium --strain E745 
+        --kingdom Bacteria 
         $pacbio_path/assembly.fasta`
 
 ## Prokka Annotation for SPAdes Assembly
 
 The SPAdes assembly was annotated using Prokka with the following command:
 
-`prokka \
-        --outdir $spades_path/prokka_annot --force \
-        --prefix E_faecium --addgenes \
-        --genus Enterococcus --species faecium --strain E745 \
-        --kingdom Bacteria \
+`prokka 
+        --outdir $spades_path/prokka_annot --force 
+        --prefix E_faecium --addgenes 
+        --genus Enterococcus --species faecium --strain E745 
+        --kingdom Bacteria 
         $spades_path/scaffolds.fasta`
 
 The annotated files for both assemblies provide detailed information about the identified genes and other genomic features. These annotations are crucial for understanding the functional elements of the genome and for downstream comparative genomics and functional analyses.
